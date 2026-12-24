@@ -1,0 +1,6 @@
+template_id: ICM-MSW-4
+template_version: 1.0.0
+factory_revision: null # Populate actual immutable revision or inventory/digest during instantiation.
+selected_blueprints: []
+selected_guidance: []
+local_amendments: []

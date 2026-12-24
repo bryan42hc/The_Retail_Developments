@@ -1,0 +1,21 @@
+schema_version: 1
+solution_id: "{{SOLUTION_ID}}"
+active_increment: null
+stage_states:
+  01-definition-and-proposal:
+    status: not_started
+    activity: null
+    handoff: null
+  02-proof-of-concept:
+    status: not_started
+    activity: null
+    handoff: null
+  03-development:
+    status: not_started
+    activity: null
+    handoff: null
+  04-production:
+    status: not_started
+    activity: null
+    handoff: null
+blockers: []

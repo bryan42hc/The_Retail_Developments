@@ -1,0 +1,7 @@
+schema_version: 1
+solution_id: "{{SOLUTION_ID}}"
+approved_definition: null
+accepted_poc: null
+qualified_candidate: null
+deployed_release: null
+operational_acceptance: null

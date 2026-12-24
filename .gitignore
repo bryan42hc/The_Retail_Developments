@@ -1,0 +1,24 @@
+# Transient builds and dependencies; stage source and delivery remain tracked.
+**/node_modules/
+**/bin/
+**/obj/
+**/.venv/
+**/venv/
+**/__pycache__/
+*.pyc
+**/.pytest_cache/
+**/.cache/
+**/coverage/
+**/TestResults/
+**/.DS_Store
+**/Thumbs.db
+# Local environments and secret-bearing files.
+.env
+.env.*
+!.env.example
+!.env.sample
+*.local.env
+*.pfx
+*.p12
+*.key
+# Keep sanitized examples and reviewed summaries in their canonical outputs.

@@ -1,0 +1,20 @@
+# Factory format. Paths are workspace-relative. Never invent identities.
+schema_version: 1
+solution_id: "{{SOLUTION_ID}}"
+increment_id: "{{INCREMENT_ID}}"
+stage_id: "{{STAGE_ID}}"
+package_id: "{{PACKAGE_ID}}"
+predecessor:
+  stage_id: "{{PREVIOUS_STAGE_OR_HUMAN_ENTRY}}"
+  package_id: null
+  handoff_revision: null
+artifacts:
+  - id: "{{ARTIFACT_ID}}"
+    path: "{{WORKSPACE_RELATIVE_CANONICAL_PATH}}"
+    scope: "{{RELEVANT_SECTION_OR_DEFINED_FILE_SET}}"
+    revision: null # Populate actual immutable revision when available.
+    integrity_reference: null # Actual digest/inventory; at least one resolvable integrity identity is required.
+human_inputs: [] # Populate actual contribution references.
+source_baselines: [] # Populate exact qualified/reused source identities when applicable.
+approval_reference: null # Actual human decision, or null while proposed.
+next_action: null # Only the precise action supported by the actual decision.
